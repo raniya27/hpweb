@@ -1,0 +1,417 @@
+.headh{
+    display: flex;
+    background:#ffffff;
+    height: 68px;
+    
+}
+.hpphoto img{
+    margin-top: -40px;
+    width: 90px;
+    margin-left: 125px;
+    margin-bottom: -40px;
+
+}
+.ex{
+    margin-left:68px ;
+    color: rgb(57, 56, 62);
+}
+.shop{
+    margin-left: 40px;
+    color: dimgrey;
+}
+.sup{
+    margin-left: 40px;
+    color: dimgrey;
+}
+.box input{
+ margin-left: 233px;
+width: 420px;
+height: 40px;
+}
+
+.icon1 i{
+margin-left: -28px;
+margin-top: 18px;
+}
+
+
+
+
+.but button{
+    color: white;
+    background-color: rgb(3, 3, 3);
+    margin-left: 120px;
+    margin-top: 11px;
+    height: 40px;
+    width:97px ;
+
+}
+.father{
+position: relative;
+}
+.image img{
+    width:1510px;
+    height: 620px;   
+}
+
+.text {
+    position: absolute;
+    margin-top: -239px;
+    color: aliceblue;
+    margin-left:200px ;
+ font-weight: 900px;
+}
+.line hr{
+    position: absolute;
+    width: 1505px;
+    margin-top:-160px ;
+
+}
+.text1{
+    margin-top: -220px;
+    color: #ffffff;
+    margin-top: -161px;
+     font-weight:bold ;
+     margin-left: 200px;
+     
+
+}
+.but2 {
+    margin-left:500px ;
+    margin-top: -42px;
+
+}
+.but2 button{
+    width:100px ;
+    height:40px ;
+}
+.pg2 {
+    margin-top: 200px;
+color: #0a0909;
+margin-left: 100px;
+margin-bottom: 10px;
+}
+.line2 hr{
+     width: 1505px;
+    background-color: black;
+    height: 1px;
+    
+   
+}
+.sentence2 h2{
+         margin-left: 100px;
+         margin-top: -7px;
+}
+.image1 img{
+border:1px solid black;
+    width: 400px;
+    
+    margin-left:200px ;
+
+}
+.image2 img{
+border:1px solid black;
+
+    width: 400px;
+    margin-left:30px ;
+    
+
+}
+.image3 img{
+border:1px solid black;
+    width: 400px;
+    
+    margin-left:30px ;
+
+
+}
+.images{
+    display: flex;
+}
+.print{
+    color: #ebe8e8;
+    background-color: rgb(8, 2, 52);
+    width: 402px;
+    margin-top: -5px;
+    height: 80px;
+    margin-left:201px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}.pc{
+    color: #ebe8e8;
+    background-color: rgb(12, 4, 60);
+    width: 402px;
+    margin-top: -80px;
+    height: 80px;
+    margin-left:631px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}.moniter{
+    color: #ebe8e8;
+    background-color: rgb(9, 2, 55);
+    width: 402px;
+    margin-top: -81px;
+    height: 80px;
+    margin-left:1063px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lastimg img{
+    width: 750px;
+    height: 420px;
+    margin-left: 201px;
+    margin-top:60px ;
+}
+.forflex{
+    display: flex;
+    margin-top: 20px;
+}
+.boostpro {
+    margin-left: 20px;
+    margin-top:20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:xx-large;
+    font-weight:normal;
+    font-weight: 500;
+}
+.line3 hr{
+
+    width: 500px;
+    background-color: black;
+    height: 1px;
+    margin-top:-260px;
+    margin-right:40px ;
+}
+.sentence{
+    margin-left:960px ;
+    font-family:sans-serif ;
+    margin-top: -5px;
+}
+.but3 {
+    margin-left:980px ;
+    margin-top: -2px;
+
+}
+.but3 button{
+    width:100px ;
+    height:40px ;
+     color: white;
+    background-color: rgb(3, 3, 3);
+}
+
+.but4 button{
+    color:black;
+    background-color:white;
+    margin-left: 1100px;
+    width: 310px;
+    height: 40px;
+    
+    
+}
+.but4{
+    margin-bottom: 60px;
+    margin-top: -40px;
+   
+}
+.fatherfoot{
+    background-color: #000000;
+    color:#ffffff;
+    margin-top: 120px;
+    height: 580px;
+
+}
+.foothead{
+    padding-top: 10px;
+    margin-left:98px ;
+
+    font-size: 23px;
+        line-height: 40px;
+        
+}
+
+.butlast button{
+    margin-top:30px ;
+    margin-left:400px ;
+    width: 110px;
+    height:44px ;
+    margin-right: 85px;
+
+}
+.footline1 hr{
+    margin-top:10px ;
+    color:#ffffff;
+    
+    
+}
+.foo{
+    display: flex;
+}
+.related  h5{
+    margin-left:140px ;
+    margin-top: 10px;
+
+}
+.hr2 hr{
+    width: 1200px;
+    margin-left: 138px;
+}
+.country h5{
+      margin-left: 140px;
+}
+.hr3 hr{
+    width: 1200px;
+    margin-left: 138px;
+}
+.stanza1 h4{
+    margin-left: 138px;
+    width: 180px;
+    font-weight:lighter ;
+}
+.stanza2 h4{
+     margin-left: 138px;
+    width: 180px;
+    font-weight:lighter ;
+}
+.stanza3 h4{
+     margin-left: 138px;
+    width: 180px;
+    font-weight:lighter ;
+}
+.stanza4 h4{
+     margin-left: 138px;
+    width: 180px;
+    font-weight:lighter ;
+}
+.alllogo{
+    display: flex;
+}
+.stanzahead{
+    display: flex;
+}
+.stanza1:hover{
+    text-decoration: underline;
+}
+.stanza2:hover{
+    text-decoration: underline;
+}
+.stanza3:hover{
+    text-decoration: underline;
+}
+.stanza4:hover{
+    text-decoration: underline;
+}
+.stanza5:hover{
+    text-decoration: underline;
+}
+.hr4 hr{
+    width: 1200px;
+    margin-left: 138px;
+}
+
+.mainlast{
+    display: flex;
+    margin-left: 135px;
+}
+.recalls2{
+    margin-left: 10px;
+    font-size: small;
+}
+.recalls3{
+    margin-left: 10px;
+font-size: small;
+}
+.recalls4{
+margin-left: 10px;
+font-size: small;
+}
+.recalls5{
+    margin-left: 10px;
+    font-size: small;
+
+}
+.recalls6{
+    margin-left: 10px;
+font-size: small;
+}
+.recalls7{
+    margin-left: 10px;
+font-size: small;
+}
+.recalls8{
+    margin-left: 10px;
+font-size: small;
+}
+.recalls1{
+    font-size: small;
+}
+.recalls1:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls2:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls3:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls4:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls5:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls6:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls7:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.recalls8:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.ls{
+    margin-left: 130px;
+    font-size:small;
+}
+.image1 img:hover{
+    transform: scale(1.1);
+    border: 0px;
+
+    cursor: zoom-in; 
+       cursor: pointer;
+}
+.image1 img{
+    transition: transform 0.3s ease;
+}
+.image2 img:hover{
+    transform: scale(1.1);
+    border: 0px;
+
+    cursor: zoom-in; 
+       cursor: pointer;
+}
+.image2 img{
+    transition: transform 0.3s ease;
+}
+.image3 img:hover{
+    transform: scale(1.1);
+    border: 0px;
+
+    cursor: zoom-in; 
+       cursor: pointer;
+}
+.image3 img{
+    transition: transform 0.3s ease;
+}
